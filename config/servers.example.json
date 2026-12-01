@@ -1,0 +1,12 @@
+[
+    {
+        "name": "ubuntu-server",
+        "host": "192.0.2.10",
+        "username": "linuxuser"
+    },
+    {
+        "name": "debian-server",
+        "host": "192.0.2.20",
+        "username": "linuxuser"
+    }
+]

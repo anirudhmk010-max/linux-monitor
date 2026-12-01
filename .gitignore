@@ -1,0 +1,43 @@
+# Environment and credentials
+config/dashboard.env
+config/dashboard.env.backup
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor backups
+*.swp
+*~
+*.save
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Reports
+reports/
+
+# Virtual environments
+venv/
+.venv/
+
+# Operating system files
+.DS_Store
+Thumbs.d
+
+config/servers.jsonb
+
+# Private server configuration
+config/servers.json
+
+# Old or unused files
+backend/web.py
+backend/web_aoo.py
+backend/web_app_backup.py
