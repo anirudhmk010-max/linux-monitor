@@ -140,13 +140,7 @@ print(json.dumps(result))
             "error": str(error)
         }
 
-
 if __name__ == "__main__":
 
-    data = get_remote_metrics(
-        "192.168.1.11",
-        "anu"
-    )
-
-    print("\n===== REMOTE SERVER MONITOR =====")
-    print(json.dumps(data, indent=4))
+    print("Run this module through the main Linux Monitor application.")
+    print("Configure remote servers in config/servers.json.")
